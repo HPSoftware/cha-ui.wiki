@@ -57,7 +57,7 @@ You can refer to [Slack doc](https://api.slack.com/docs/message-buttons) for det
 #### Example
 > Example is based on `hubot. 
 
-**NOTE:** However `Cha` is chatops tool independent, see [[Cha and Hubot]] for how to configure `Cha` and `Hubot`
+**NOTE:** However `Cha` is chatops tool independent, see [[Scratch from Hubot project]] for how to configure `Cha` and `Hubot`
 
 ```coffeescript
 msgData =
